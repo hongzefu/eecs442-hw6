@@ -1,0 +1,26 @@
+[project]
+name = "eecs-442-hw6"
+version = "0.1.0"
+description = "UV-managed environment for the EECS 442 HW6 diffusion notebook."
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "accelerate",
+    "bitsandbytes",
+    "diffusers",
+    "einops",
+    "huggingface-hub==0.33.5",
+    "ipykernel",
+    "ipywidgets",
+    "mediapy",
+    "pillow",
+    "requests",
+    "safetensors",
+    "sentencepiece",
+    "torch==2.6.0",
+    "torchvision==0.21.0",
+    "tqdm",
+    "transformers==4.49.0",
+]
+
+[tool.uv]
+package = false
